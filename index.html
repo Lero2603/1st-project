@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lero inc. — KI-Agenten für Ihr Unternehmen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ── HEADER ──────────────────────────────────── -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-main">Lero</span><span class="logo-accent">inc.</span>
+            </a>
+            <nav class="nav">
+                <a href="#about"    data-i18n="nav.about">Über uns</a>
+                <a href="#services" data-i18n="nav.services">Leistungen</a>
+                <a href="#cases"    data-i18n="nav.cases">Fallstudien</a>
+                <a href="#contact"  data-i18n="nav.contact">Kontakt</a>
+            </nav>
+            <div class="lang-switch" role="group" aria-label="Sprache wählen">
+                <button class="lang-btn active" data-lang="de">DE</button>
+                <button class="lang-btn"        data-lang="en">EN</button>
+            </div>
+            <a href="#contact" class="btn btn-primary nav-cta" data-i18n="nav.cta">Projekt besprechen</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ── HERO ───────────────────────────────────── -->
+        <section id="hero">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <span class="hero-tag" data-i18n="hero.tag">KI-Plattform der nächsten Generation</span>
+                    <h1 class="hero-title" data-i18n-html="hero.title">KI-Agenten<br>für Ihr<br>Unternehmen</h1>
+                    <p class="hero-sub" data-i18n="hero.sub">Lero inc. automatisiert Routineaufgaben und skaliert Prozesse mit intelligenten KI-Agenten, die rund um die Uhr arbeiten.</p>
+                    <div class="hero-actions">
+                        <a href="#contact"  class="btn btn-primary btn-lg" data-i18n="hero.cta1">Projekt starten</a>
+                        <a href="#cases"    class="btn btn-ghost   btn-lg" data-i18n="hero.cta2">Fallstudien ansehen</a>
+                    </div>
+                </div>
+                <div class="hero-canvas-wrap">
+                    <canvas id="hero-canvas"></canvas>
+                </div>
+            </div>
+            <div class="hero-scroll-hint">
+                <span data-i18n="hero.scroll">Nach unten scrollen</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        </section>
+
+        <!-- ── ÜBER UNS ────────────────────────────────── -->
+        <section id="about" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-label" data-i18n="about.label">Über das Unternehmen</div>
+                    <h2 class="section-title" data-i18n-html="about.title">Wir entwickeln Intelligenz<br>für Ihr Unternehmen</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card fade-up">
+                        <div class="about-icon">
+                            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" stroke="#2563EB" stroke-width="1.5"/><path d="M10.5 16.5l3.5 3.5 7.5-7.5" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3 data-i18n="about.m.title">Mission</h3>
+                        <p data-i18n="about.m.text">KI-Technologien für Unternehmen jeder Größe zugänglich und verständlich zu machen. Automatisierung ist ein Wachstumsinstrument, kein Ersatz für Menschen.</p>
+                    </div>
+                    <div class="about-card fade-up">
+                        <div class="about-icon">
+                            <svg viewBox="0 0 32 32" fill="none"><path d="M8 27V17M16 27V9M24 27V20" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="about.a.title">Ansatz</h3>
+                        <p data-i18n="about.a.text">Wir beginnen mit einem gründlichen Prozessaudit, identifizieren Engpässe und implementieren gezielte Lösungen. Keine Vorlagen – nur maßgeschneiderte Agenten für Ihre Aufgabe.</p>
+                    </div>
+                    <div class="about-card fade-up">
+                        <div class="about-icon">
+                            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="10" r="4" stroke="#2563EB" stroke-width="1.5"/><circle cx="8" cy="23" r="3.5" stroke="#2563EB" stroke-width="1.5"/><circle cx="24" cy="23" r="3.5" stroke="#2563EB" stroke-width="1.5"/><path d="M11.5 22.5l4.5-8.5 4.5 8.5" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3 data-i18n="about.t.title">Team</h3>
+                        <p data-i18n="about.t.text">ML-Ingenieure, Business-Analysten und Produktdesigner. Wir sprechen die Sprache des Kunden – und die Sprache der Daten.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── LEISTUNGEN ─────────────────────────────── -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-label" data-i18n="services.label">Unsere Leistungen</div>
+                    <h2 class="section-title" data-i18n-html="services.title">Vollständiger KI-Agenten-<br>Implementierungszyklus</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card fade-up">
+                        <div class="service-num">01</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="5" stroke="#2563EB" stroke-width="1.5"/><circle cx="20" cy="20" r="5.5" stroke="#2563EB" stroke-width="1.5"/><path d="M20 6v4M20 30v4M6 20h4M30 20h4" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="s1.title">KI-Agenten Entwicklung</h3>
+                        <p data-i18n="s1.text">Wir konzipieren und trainieren Agenten für Ihr Geschäftsfeld. Von einfachen Chatbots bis zu komplexen Multi-Agenten-Entscheidungssystemen.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <div class="service-num">02</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><path d="M8 20h6l4-8 4 16 4-8h6" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3 data-i18n="s2.title">Prozessintegration</h3>
+                        <p data-i18n="s2.text">Wir integrieren Agenten in bestehende Infrastruktur: CRM, ERP, Messenger, interne Systeme – ohne Betriebsunterbrechung.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <div class="service-num">03</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="11" stroke="#2563EB" stroke-width="1.5"/><path d="M20 14v6l4 4" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="s3.title">Support-Automatisierung</h3>
+                        <p data-i18n="s3.text">KI-Agenten bearbeiten eingehende Anfragen 24/7, klassifizieren Anliegen und lösen Standardaufgaben ohne Operatorbeteiligung.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <div class="service-num">04</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 40 40" fill="none"><rect x="7" y="27" width="7" height="7" rx="1.5" fill="rgba(37,99,235,.1)" stroke="#2563EB" stroke-width="1.5"/><rect x="16.5" y="19" width="7" height="15" rx="1.5" fill="rgba(37,99,235,.1)" stroke="#2563EB" stroke-width="1.5"/><rect x="26" y="11" width="7" height="23" rx="1.5" fill="rgba(37,99,235,.1)" stroke="#2563EB" stroke-width="1.5"/></svg>
+                        </div>
+                        <h3 data-i18n="s4.title">Analytik &amp; Reporting</h3>
+                        <p data-i18n="s4.text">Echtzeit-Dashboards, automatische Berichte und prädiktive Analytik – der Agent handelt nicht nur, sondern erklärt auch seine Entscheidungen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── FALLSTUDIEN ────────────────────────────── -->
+        <section id="cases" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-label" data-i18n="cases.label">Fallstudien</div>
+                    <h2 class="section-title" data-i18n-html="cases.title">Echte Ergebnisse<br>echter Unternehmen</h2>
+                </div>
+                <div class="cases-grid">
+                    <div class="case-card fade-up">
+                        <div class="case-meta">
+                            <span class="case-tag"    data-i18n="c1.tag">Einzelhandel</span>
+                            <span class="case-result" data-i18n="c1.result">↑32% Bearbeitungsgeschwindigkeit</span>
+                        </div>
+                        <h3 data-i18n="c1.name">RetailPro GmbH</h3>
+                        <p  data-i18n="c1.text">Eine große Handelskette war in Stoßzeiten überlastet. Wir implementierten einen KI-Agenten für die Auftragsverarbeitung – automatische Zuweisung, Bestätigung und Statusverfolgung.</p>
+                        <ul class="case-metrics">
+                            <li data-i18n-html="c1.m1"><span class="metric-val">−33%</span> Auftragsbearbeitungszeit</li>
+                            <li data-i18n-html="c1.m2"><span class="metric-val">−47%</span> Bedienerfehler</li>
+                            <li data-i18n-html="c1.m3"><span class="metric-val">340%</span> ROI in 6 Monaten</li>
+                        </ul>
+                    </div>
+                    <div class="case-card fade-up">
+                        <div class="case-meta">
+                            <span class="case-tag"    data-i18n="c2.tag">Fintech</span>
+                            <span class="case-result" data-i18n="c2.result">↓60% manueller Aufwand</span>
+                        </div>
+                        <h3 data-i18n="c2.name">FinanzFlow AG</h3>
+                        <p  data-i18n="c2.text">Eine Finanzplattform benötigte bis zu 3 Stunden für die Kundenverifizierung. Der KI-Agent automatisierte KYC: Dokumentenprüfung, Scoring und Zulassungsentscheidungen.</p>
+                        <ul class="case-metrics">
+                            <li data-i18n-html="c2.m1"><span class="metric-val">11 Min.</span> statt 3 Std. für KYC</li>
+                            <li data-i18n-html="c2.m2"><span class="metric-val">99,2%</span> Verifizierungsgenauigkeit</li>
+                            <li data-i18n-html="c2.m3"><span class="metric-val">14.000+</span> Kunden verarbeitet</li>
+                        </ul>
+                    </div>
+                    <div class="case-card fade-up">
+                        <div class="case-meta">
+                            <span class="case-tag"    data-i18n="c3.tag">HR</span>
+                            <span class="case-result" data-i18n="c3.result">3× schnellere Einstellung</span>
+                        </div>
+                        <h3 data-i18n="c3.name">TalentBridge GmbH</h3>
+                        <p  data-i18n="c3.text">Eine HR-Plattform brauchte Geschwindigkeit ohne Qualitätsverlust. Der KI-Recruiter analysiert automatisch Lebensläufe, führt Vorscreening durch und plant Interviews.</p>
+                        <ul class="case-metrics">
+                            <li data-i18n-html="c3.m1"><span class="metric-val">15 Tage</span> statt 45 bis Abschluss</li>
+                            <li data-i18n-html="c3.m2"><span class="metric-val">1.200</span> Bewerbungen pro Tag</li>
+                            <li data-i18n-html="c3.m3"><span class="metric-val">+28%</span> Retention der Eingestellten</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── LÖSUNG ──────────────────────────────────── -->
+        <section id="solutions" class="section">
+            <div class="container">
+                <div class="section-header centered">
+                    <div class="section-label" data-i18n="solutions.label">Lösung</div>
+                    <h2 class="section-title" data-i18n-html="solutions.title">Ihr Einstieg in die<br>KI-Automatisierung</h2>
+                </div>
+                <div class="solution-single">
+                    <div class="solution-card fade-up">
+                        <div class="solution-tier" data-i18n="sol.tier">Start</div>
+                        <div class="solution-price" data-i18n="sol.price">ab 100 €</div>
+                        <p class="solution-desc" data-i18n="sol.desc">Ein KI-Agent für eine spezifische Aufgabe. Ideal für den ersten Einstieg in die Automatisierung Ihres Unternehmens.</p>
+                        <ul class="solution-features">
+                            <li data-i18n="sol.f1">Entwicklung eines Agenten</li>
+                            <li data-i18n="sol.f2">Integration in ein System</li>
+                            <li data-i18n="sol.f3">2 Monate Support</li>
+                            <li data-i18n="sol.f4">Effektivitätsbericht</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary solution-btn" data-i18n="sol.cta">Jetzt starten</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── KONTAKT ─────────────────────────────────── -->
+        <section id="contact" class="section section-dark">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-left">
+                        <div class="section-label section-label-light" data-i18n="contact.label">Kontakt</div>
+                        <h2 class="section-title section-title-light" data-i18n-html="contact.title">Bereit, Ihr Unternehmen<br>zu automatisieren?</h2>
+                        <p class="contact-sub" data-i18n="contact.sub">Hinterlassen Sie eine Anfrage – wir melden uns innerhalb von 2 Stunden und besprechen Ihre Aufgabe kostenlos.</p>
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <svg viewBox="0 0 20 20" fill="none"><path d="M10 2a6 6 0 00-6 6c0 4.25 6 10 6 10s6-5.75 6-10a6 6 0 00-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="#60A5FA"/></svg>
+                                <span data-i18n="contact.loc">Oldenburg, Deutschland</span>
+                            </div>
+                            <div class="contact-detail">
+                                <svg viewBox="0 0 20 20" fill="none"><path d="M3 5.5A1.5 1.5 0 014.5 4h11A1.5 1.5 0 0117 5.5v9a1.5 1.5 0 01-1.5 1.5h-11A1.5 1.5 0 013 14.5v-9zM3 6l7 5 7-5" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/></svg>
+                                <span>hello@leroinc.ai</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" data-i18n="form.name.label">Name</label>
+                                    <input type="text" id="name" name="name" data-i18n-ph="form.name.ph" placeholder="Max Mustermann" required>
+                                    <span class="form-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" data-i18n="form.email.label">E-Mail</label>
+                                    <input type="email" id="email" name="email" data-i18n-ph="form.email.ph" placeholder="hallo@firma.de" required>
+                                    <span class="form-error"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="company" data-i18n="form.company.label">Unternehmen</label>
+                                <input type="text" id="company" name="company" data-i18n-ph="form.company.ph" placeholder="Name Ihres Unternehmens">
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-i18n="form.msg.label">Nachricht</label>
+                                <textarea id="message" name="message" rows="4" data-i18n-ph="form.msg.ph" placeholder="Beschreiben Sie Ihr Anliegen..." required></textarea>
+                                <span class="form-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg form-submit">
+                                <span class="btn-text" data-i18n="form.submit">Anfrage senden</span>
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M11 5l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div id="form-success" class="form-success">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#34D399" stroke-width="1.5"/><path d="M7 11l3 3 5-5" stroke="#34D399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span data-i18n="form.success">Anfrage gesendet! Wir melden uns innerhalb von 2 Stunden.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── FOOTER ─────────────────────────────────────── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-main">Lero</span><span class="logo-accent">inc.</span>
+                    </a>
+                    <p data-i18n="footer.desc">Wir entwickeln und implementieren KI-Agenten, die für Sie arbeiten – schnell, präzise, fehlerfrei.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </a>
+                        <a href="#" aria-label="Xing" class="social-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 15l2.5-4.5-2-3.5H11l2 3.5-2.5 4.5H8.5zM13 17l4-7-2.5-4.5h2.5l2.5 4.5-4 7H13z" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4 data-i18n="footer.col1.title">Unternehmen</h4>
+                        <a href="#about"    data-i18n="footer.about">Über uns</a>
+                        <a href="#cases"    data-i18n="footer.cases">Fallstudien</a>
+                        <a href="#contact"  data-i18n="footer.contact.link">Kontakt</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer.col2.title">Leistungen</h4>
+                        <a href="#services"  data-i18n="footer.services">Was wir tun</a>
+                        <a href="#solutions" data-i18n="footer.solutions">Lösung</a>
+                        <a href="#contact"   data-i18n="footer.cta.link">Projekt besprechen</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span data-i18n="footer.copy">© 2025 Lero inc. Alle Rechte vorbehalten.</span>
+                <span data-i18n="footer.privacy">Datenschutzerklärung</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
